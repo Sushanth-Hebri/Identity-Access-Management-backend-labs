@@ -1,0 +1,5 @@
+Understanding IAM concepts is the motto. I have a habit of jotting down whatever I learn so I can keep a neat record of what's covered and what's left.
+As an IAM engineer, there are a lot of concepts to learn and adopt, so I'm going to take it piece by piece.
+
+-Sushanth Hebri
+Software Engineer
